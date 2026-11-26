@@ -1,0 +1,39 @@
+{
+  "manifest_version": 3,
+  "name": "Zen Vertical Tab Switcher",
+  "version": "1.2",
+  "author": "ItsMarqo",
+  "description": "Switch between visible tabs in your current Workspace using Ctrl+Up and Ctrl+Down.",
+  "icons": {
+    "48": "icon-48.png",
+    "96": "icon-96.png"
+  },
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "zen-tab-switcher@local.ext",
+      "strict_min_version": "142.0",
+      "data_collection_permissions": {
+        "required": ["none"]
+      }
+    }
+  },
+  "background": {
+    "scripts": ["background.js"]
+  },
+  "commands": {
+    "prev-tab": {
+      "suggested_key": {
+        "default": "Ctrl+Up",
+        "mac": "MacCtrl+Up"
+      },
+      "description": "Switch to previous visible tab (up)"
+    },
+    "next-tab": {
+      "suggested_key": {
+        "default": "Ctrl+Down",
+        "mac": "MacCtrl+Down"
+      },
+      "description": "Switch to next visible tab (down)"
+    }
+  }
+}
