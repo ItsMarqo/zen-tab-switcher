@@ -49,7 +49,7 @@ If a shortcut conflicts with your OS (such as Mission Control on macOS):
 
 1. Clone or download this repository:
    ```bash
-   git clone [https://github.com/YOUR-USERNAME/zen-tab-switcher.git](https://github.com/YOUR-USERNAME/zen-tab-switcher.git)
+   git clone [https://github.com/ItsMarqo/zen-tab-switcher.git](https://github.com/ItsMarqo/zen-tab-switcher.git)
    ```
 2. Open `about:debugging#/runtime/this-firefox` in Zen Browser.
 3. Click **Load Temporary Add-on...**
